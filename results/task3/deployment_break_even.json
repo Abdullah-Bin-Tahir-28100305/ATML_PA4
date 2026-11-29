@@ -1,0 +1,66 @@
+[
+  {
+    "student": "off_policy_s6304",
+    "gamma": 2,
+    "upfront_cost_s": 357.68357625599947,
+    "saving_per_request_s": -0.22843244893327497,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "off_policy_s6304",
+    "gamma": 4,
+    "upfront_cost_s": 357.68357625599947,
+    "saving_per_request_s": -0.320747334545854,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "on_policy_s6304",
+    "gamma": 2,
+    "upfront_cost_s": 2367.167607364001,
+    "saving_per_request_s": -0.23490074332096356,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "on_policy_s6304",
+    "gamma": 4,
+    "upfront_cost_s": 2367.167607364001,
+    "saving_per_request_s": -0.31131523287512364,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "off_policy_s6305",
+    "gamma": 2,
+    "upfront_cost_s": 350.7011617089993,
+    "saving_per_request_s": -0.2899244897042157,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "off_policy_s6305",
+    "gamma": 4,
+    "upfront_cost_s": 350.7011617089993,
+    "saving_per_request_s": -0.2922236130123035,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "on_policy_s6305",
+    "gamma": 2,
+    "upfront_cost_s": 2356.3650752039994,
+    "saving_per_request_s": -0.19597121163761444,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  },
+  {
+    "student": "on_policy_s6305",
+    "gamma": 4,
+    "upfront_cost_s": 2356.3650752039994,
+    "saving_per_request_s": -0.320612677124988,
+    "break_even_requests": null,
+    "note": "saving relative to adjacent target-only runs on the 120-prompt EOS-aware benchmark (64-token cap)"
+  }
+]

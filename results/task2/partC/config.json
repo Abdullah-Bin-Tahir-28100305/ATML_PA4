@@ -1,0 +1,32 @@
+{
+  "model": {
+    "name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.float16",
+    "attn_implementation": "sdpa",
+    "num_hidden_layers": 28,
+    "hidden_size": 1536,
+    "num_attention_heads": 12,
+    "num_key_value_heads": 2,
+    "vocab_size": 151936,
+    "tie_word_embeddings": true
+  },
+  "policies": [
+    "evict_sink_recent",
+    "evict_question",
+    "int4_tokenwise",
+    "int4_channelK_tokenV",
+    "hybrid_q_int2"
+  ],
+  "max_new_tokens": 16,
+  "group": 64,
+  "sink": 8,
+  "recent": 64,
+  "pool_kernel": 7,
+  "index_bytes": 2,
+  "retention_sharing": "one position set shared across all layers and KV heads (importance summed over layers, query heads and question tokens)",
+  "budget": "actual serialized bytes of the uniform INT4 channel-wise-K/token-wise-V pre-question context cache (case-specific)",
+  "answer_extractor": "first regex match \\d{5} in the decoded greedy continuation (special tokens skipped)",
+  "decode_time_quantization": "INT4 layouts quantize every newly completed 64-token block (question + generated); eviction/hybrid keep question/generated tokens in FP16 (shared component)",
+  "fixed_parameters_note": "no retention parameter was tuned; sink=8, recent=64 prescribed; pooling kernel 7 fixed a priori from SnapKV"
+}

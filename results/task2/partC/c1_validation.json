@@ -1,0 +1,215 @@
+{
+  "model": {
+    "name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.float16",
+    "attn_implementation": "sdpa",
+    "num_hidden_layers": 28,
+    "hidden_size": 1536,
+    "num_attention_heads": 12,
+    "num_key_value_heads": 2,
+    "vocab_size": 151936,
+    "tie_word_embeddings": true
+  },
+  "records": [
+    {
+      "id": "KV-2048-start-0-00",
+      "L_context": 2633,
+      "L_total": 2667,
+      "compared_positions": "last 64 context positions + all 34 question-suffix positions",
+      "split_vs_full_logits_max_abs": 0.171875,
+      "split_vs_full_last_logits_max_abs": 0.0537109375,
+      "split_vs_full_argmax_agreement": 0.9897959232330322,
+      "greedy_hf_generate": [
+        17,
+        21,
+        23,
+        18,
+        21,
+        151645
+      ],
+      "greedy_split_path": [
+        17,
+        21,
+        23,
+        18,
+        21,
+        151645
+      ],
+      "greedy_tokens_identical": true,
+      "retain100_vs_split_first_logits_max_abs": 0.0,
+      "retain100_tokens_identical": true,
+      "eviction_vs_masked_full_max_abs": 0.1015625,
+      "eviction_vs_masked_full_argmax_agreement": 1.0,
+      "all_logits_finite": true,
+      "decoded_split": "26836",
+      "gold": "26836"
+    },
+    {
+      "id": "KV-2048-end-8-00",
+      "L_context": 2614,
+      "L_total": 2647,
+      "compared_positions": "last 64 context positions + all 33 question-suffix positions",
+      "split_vs_full_logits_max_abs": 0.08642578125,
+      "split_vs_full_last_logits_max_abs": 0.0625,
+      "split_vs_full_argmax_agreement": 0.9999999403953552,
+      "greedy_hf_generate": [
+        18,
+        18,
+        21,
+        18,
+        19,
+        151645
+      ],
+      "greedy_split_path": [
+        18,
+        18,
+        21,
+        18,
+        19,
+        151645
+      ],
+      "greedy_tokens_identical": true,
+      "retain100_vs_split_first_logits_max_abs": 0.0,
+      "retain100_tokens_identical": true,
+      "eviction_vs_masked_full_max_abs": 0.0830078125,
+      "eviction_vs_masked_full_argmax_agreement": 1.0,
+      "all_logits_finite": true,
+      "decoded_split": "33634",
+      "gold": "33634"
+    },
+    {
+      "id": "KV-4096-middle-2-00",
+      "L_context": 5234,
+      "L_total": 5268,
+      "compared_positions": "last 64 context positions + all 34 question-suffix positions",
+      "split_vs_full_logits_max_abs": 0.10546875,
+      "split_vs_full_last_logits_max_abs": 0.0625,
+      "split_vs_full_argmax_agreement": 0.9897959232330322,
+      "greedy_hf_generate": [
+        23,
+        24,
+        23,
+        24,
+        16,
+        151645
+      ],
+      "greedy_split_path": [
+        23,
+        24,
+        23,
+        24,
+        16,
+        151645
+      ],
+      "greedy_tokens_identical": true,
+      "retain100_vs_split_first_logits_max_abs": 0.0,
+      "retain100_tokens_identical": true,
+      "eviction_vs_masked_full_max_abs": 0.1328125,
+      "eviction_vs_masked_full_argmax_agreement": 1.0,
+      "all_logits_finite": true,
+      "decoded_split": "89891",
+      "gold": "89891"
+    },
+    {
+      "id": "KV-4096-end-0-00",
+      "L_context": 5233,
+      "L_total": 5266,
+      "compared_positions": "last 64 context positions + all 33 question-suffix positions",
+      "split_vs_full_logits_max_abs": 0.109375,
+      "split_vs_full_last_logits_max_abs": 0.0595703125,
+      "split_vs_full_argmax_agreement": 0.9999999403953552,
+      "greedy_hf_generate": [
+        21,
+        23,
+        20,
+        18,
+        19,
+        151645
+      ],
+      "greedy_split_path": [
+        21,
+        23,
+        20,
+        18,
+        19,
+        151645
+      ],
+      "greedy_tokens_identical": true,
+      "retain100_vs_split_first_logits_max_abs": 0.0,
+      "retain100_tokens_identical": true,
+      "eviction_vs_masked_full_max_abs": 0.125,
+      "eviction_vs_masked_full_argmax_agreement": 1.0,
+      "all_logits_finite": true,
+      "decoded_split": "68534",
+      "gold": "68534"
+    },
+    {
+      "id": "KV-2048-middle-8-01",
+      "L_context": 2614,
+      "L_total": 2648,
+      "compared_positions": "last 64 context positions + all 34 question-suffix positions",
+      "split_vs_full_logits_max_abs": 0.109375,
+      "split_vs_full_last_logits_max_abs": 0.0458984375,
+      "split_vs_full_argmax_agreement": 1.0,
+      "greedy_hf_generate": [
+        20,
+        19,
+        22,
+        21,
+        24,
+        151645
+      ],
+      "greedy_split_path": [
+        20,
+        19,
+        22,
+        21,
+        24,
+        151645
+      ],
+      "greedy_tokens_identical": true,
+      "retain100_vs_split_first_logits_max_abs": 0.0,
+      "retain100_tokens_identical": true,
+      "eviction_vs_masked_full_max_abs": 0.109375,
+      "eviction_vs_masked_full_argmax_agreement": 1.0,
+      "all_logits_finite": true,
+      "decoded_split": "54769",
+      "gold": "54769"
+    },
+    {
+      "id": "KV-4096-start-8-01",
+      "L_context": 5204,
+      "L_total": 5238,
+      "compared_positions": "last 64 context positions + all 34 question-suffix positions",
+      "split_vs_full_logits_max_abs": 0.109375,
+      "split_vs_full_last_logits_max_abs": 0.048828125,
+      "split_vs_full_argmax_agreement": 1.0,
+      "greedy_hf_generate": [
+        21,
+        17,
+        21,
+        23,
+        21,
+        151645
+      ],
+      "greedy_split_path": [
+        21,
+        17,
+        21,
+        23,
+        21,
+        151645
+      ],
+      "greedy_tokens_identical": true,
+      "retain100_vs_split_first_logits_max_abs": 0.0,
+      "retain100_tokens_identical": true,
+      "eviction_vs_masked_full_max_abs": 0.09375,
+      "eviction_vs_masked_full_argmax_agreement": 1.0,
+      "all_logits_finite": true,
+      "decoded_split": "62686",
+      "gold": "62686"
+    }
+  ],
+  "note": "FP16 numerics: small logit differences between full and split execution are expected; tokens and argmax agreement are the functional check."
+}

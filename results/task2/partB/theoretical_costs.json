@@ -1,0 +1,28 @@
+{
+  "T": 256,
+  "attended_pairs_per_head_per_layer": {
+    "dense": 32896,
+    "window64": 14368,
+    "window33": 7920,
+    "dilated_offsets_head": 8320,
+    "dilated_model_mean_per_head": 11344.0
+  },
+  "persistent_state_bytes_per_layer": {
+    "dense_kv_fp32": 262144,
+    "window64_kv_fp32": 65536,
+    "dilated_kv_fp32": 162304,
+    "linear_state_fp32": 16896,
+    "hybrid_linear_fp32_plus_local_kv_fp16": 16896
+  },
+  "candidate_positions_per_query": {
+    "dense": "all preceding (<=T)",
+    "window64": 64,
+    "dilated": "heads0-1: 64 local; heads2-3: 64 at stride 4 (span 253)",
+    "linear": "all preceding via fixed-size state",
+    "hybrid": "heads0-1: 33 local; heads2-3: fixed state"
+  },
+  "receptive_field_limit_two_layers": {
+    "window64": 126,
+    "window33": 64
+  }
+}

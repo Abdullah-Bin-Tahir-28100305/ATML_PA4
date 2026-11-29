@@ -1,0 +1,4 @@
+{
+  "supported": false,
+  "reason": "compute capability (7, 5) < 8.0; no 2:4 sparse tensor cores used"
+}

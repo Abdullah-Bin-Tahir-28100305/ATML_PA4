@@ -1,0 +1,219 @@
+{
+  "rule": "lowest perplexity on the 32-sequence C4 training development manifest (adaptive candidates only; uniform reported as reference)",
+  "selected": {
+    "0.5": {
+      "design": "owl_block",
+      "lambda": 0.08,
+      "dev_ppl": 16.792001466575215,
+      "uniform_dev_ppl": 17.08516019267785
+    },
+    "0.75": {
+      "design": "owl_block",
+      "lambda": 0.16,
+      "dev_ppl": 180.560174641338,
+      "uniform_dev_ppl": 1462.4956042719716
+    }
+  },
+  "candidates": [
+    {
+      "target": 0.5,
+      "design": "uniform",
+      "lambda": 0.0,
+      "dev_ppl": 17.08516019267785,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.5,
+      "s_max": 0.5,
+      "prune_time_s": 26.41662038100003
+    },
+    {
+      "target": 0.5,
+      "design": "owl_block",
+      "lambda": 0.04,
+      "dev_ppl": 16.840728165661957,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.44225304013206845,
+      "s_max": 0.5222532484266493,
+      "prune_time_s": 22.816761514000063
+    },
+    {
+      "target": 0.5,
+      "design": "owl_block",
+      "lambda": 0.08,
+      "dev_ppl": 16.792001466575215,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.3845060802641369,
+      "s_max": 0.5445061093284971,
+      "prune_time_s": 24.222263171999657
+    },
+    {
+      "target": 0.5,
+      "design": "owl_block",
+      "lambda": 0.12,
+      "dev_ppl": 16.904866788203478,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.32675912039620536,
+      "s_max": 0.5667597452799479,
+      "prune_time_s": 26.734095718999924
+    },
+    {
+      "target": 0.5,
+      "design": "owl_block",
+      "lambda": 0.16,
+      "dev_ppl": 17.11231135546279,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.26901202731662327,
+      "s_max": 0.5890121459960938,
+      "prune_time_s": 25.862282363000304
+    },
+    {
+      "target": 0.5,
+      "design": "wanda_err_proj",
+      "lambda": 0.04,
+      "dev_ppl": 17.225394857955347,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.4879218207465278,
+      "s_max": 0.5679216657366072,
+      "prune_time_s": 25.565189398000257
+    },
+    {
+      "target": 0.5,
+      "design": "wanda_err_proj",
+      "lambda": 0.08,
+      "dev_ppl": 17.4600152106994,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.4758432176378038,
+      "s_max": 0.6358433314732143,
+      "prune_time_s": 26.21168121499977
+    },
+    {
+      "target": 0.5,
+      "design": "wanda_err_proj",
+      "lambda": 0.12,
+      "dev_ppl": 17.803966056394678,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.4637650383843316,
+      "s_max": 0.7037650698707217,
+      "prune_time_s": 25.775895232999574
+    },
+    {
+      "target": 0.5,
+      "design": "wanda_err_proj",
+      "lambda": 0.16,
+      "dev_ppl": 18.35011760151716,
+      "zeros": 655097856,
+      "achieved_sparsity": 0.5,
+      "s_min": 0.4516868591308594,
+      "s_max": 0.7716867356073289,
+      "prune_time_s": 25.745500235999316
+    },
+    {
+      "target": 0.75,
+      "design": "uniform",
+      "lambda": 0.0,
+      "dev_ppl": 1462.4956042719716,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.75,
+      "s_max": 0.75,
+      "prune_time_s": 25.407826752999426
+    },
+    {
+      "target": 0.75,
+      "design": "owl_block",
+      "lambda": 0.04,
+      "dev_ppl": 653.7570565602796,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.6922530401320685,
+      "s_max": 0.7722532484266493,
+      "prune_time_s": 25.217416878000222
+    },
+    {
+      "target": 0.75,
+      "design": "owl_block",
+      "lambda": 0.08,
+      "dev_ppl": 279.5516956531948,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.6345060802641369,
+      "s_max": 0.7945061093284971,
+      "prune_time_s": 25.275667289000012
+    },
+    {
+      "target": 0.75,
+      "design": "owl_block",
+      "lambda": 0.12,
+      "dev_ppl": 198.38503745160446,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.5767591203962054,
+      "s_max": 0.8167597452799479,
+      "prune_time_s": 25.424599398999817
+    },
+    {
+      "target": 0.75,
+      "design": "owl_block",
+      "lambda": 0.16,
+      "dev_ppl": 180.560174641338,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.5190120273166232,
+      "s_max": 0.8390121459960938,
+      "prune_time_s": 25.378081226000177
+    },
+    {
+      "target": 0.75,
+      "design": "wanda_err_proj",
+      "lambda": 0.04,
+      "dev_ppl": 1745.0251701698708,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.7384028964572482,
+      "s_max": 0.8184028988792783,
+      "prune_time_s": 25.27879776899954
+    },
+    {
+      "target": 0.75,
+      "design": "wanda_err_proj",
+      "lambda": 0.08,
+      "dev_ppl": 1229.2465895105433,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.7274585300021701,
+      "s_max": 0.85,
+      "prune_time_s": 25.31820427399998
+    },
+    {
+      "target": 0.75,
+      "design": "wanda_err_proj",
+      "lambda": 0.12,
+      "dev_ppl": 1708.410891442797,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.7175284491644965,
+      "s_max": 0.85,
+      "prune_time_s": 25.27945009999985
+    },
+    {
+      "target": 0.75,
+      "design": "wanda_err_proj",
+      "lambda": 0.16,
+      "dev_ppl": 3107.3243549185236,
+      "zeros": 982646784,
+      "achieved_sparsity": 0.75,
+      "s_min": 0.7079336378309462,
+      "s_max": 0.85,
+      "prune_time_s": 25.207807112999944
+    }
+  ],
+  "selected_before_test_utc": "2026-11-28T12:50:06Z",
+  "note": "No WikiText-2 / C4-validation / HellaSwag data were loaded in this stage."
+}

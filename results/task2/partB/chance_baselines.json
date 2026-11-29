@@ -1,0 +1,8 @@
+{
+  "label_space_chance": 0.015625,
+  "random_choice_among_present_values": {
+    "K4": 0.25,
+    "K8": 0.125,
+    "K16": 0.0625
+  }
+}

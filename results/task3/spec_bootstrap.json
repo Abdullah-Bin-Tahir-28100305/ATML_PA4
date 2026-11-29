@@ -1,0 +1,399 @@
+{
+  "unit": "prompt (reps averaged), 5,000 resamples",
+  "primary_eos|original|g2|throughput_ratio_vs_1": {
+    "point": -0.19314963011354702,
+    "ci_low": -0.21536727987346735,
+    "ci_high": -0.17031243839620336,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.011651554365111262,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|original|g4|throughput_ratio_vs_1": {
+    "point": -0.2238848419579751,
+    "ci_low": -0.24878149389683246,
+    "ci_high": -0.19733254266668585,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.013010090441719089,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|off_policy_s6304|g2|throughput_ratio_vs_1": {
+    "point": -0.1912571218153788,
+    "ci_low": -0.21642085814535025,
+    "ci_high": -0.16614767264829677,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.012873010264368389,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|off_policy_s6304|g4|throughput_ratio_vs_1": {
+    "point": -0.202647759033329,
+    "ci_low": -0.2269214650318402,
+    "ci_high": -0.1781060107084844,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.01235563774402152,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|on_policy_s6304|g2|throughput_ratio_vs_1": {
+    "point": -0.19341531618741525,
+    "ci_low": -0.21421429770131373,
+    "ci_high": -0.17241171895914956,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.010557718369363948,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|on_policy_s6304|g4|throughput_ratio_vs_1": {
+    "point": -0.2049558248992296,
+    "ci_low": -0.2284259440879969,
+    "ci_high": -0.1821865526567783,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.01187936776662772,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|off_policy_s6305|g2|throughput_ratio_vs_1": {
+    "point": -0.19959915585813426,
+    "ci_low": -0.2218605374481863,
+    "ci_high": -0.1763223358128749,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.011736713549615405,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|off_policy_s6305|g4|throughput_ratio_vs_1": {
+    "point": -0.19992594067173142,
+    "ci_low": -0.22592720070708958,
+    "ci_high": -0.17529842400455392,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.013180055384522537,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|on_policy_s6305|g2|throughput_ratio_vs_1": {
+    "point": -0.19113730245721283,
+    "ci_low": -0.2133289472700059,
+    "ci_high": -0.1688575520530884,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.011512943616405662,
+    "p_two_sided_sign": 0.0
+  },
+  "primary_eos|on_policy_s6305|g4|throughput_ratio_vs_1": {
+    "point": -0.20631272583724491,
+    "ci_low": -0.23103974453449216,
+    "ci_high": -0.1822439478968393,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.012563024580299635,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|original|g2|throughput_ratio_vs_1": {
+    "point": -0.1192819475898298,
+    "ci_low": -0.14227942898631604,
+    "ci_high": -0.09483960657550738,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.012082067061300458,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|original|g4|throughput_ratio_vs_1": {
+    "point": -0.1525771517267126,
+    "ci_low": -0.2014302434481901,
+    "ci_high": -0.10813289753273282,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.023962759552013848,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|off_policy_s6304|g2|throughput_ratio_vs_1": {
+    "point": -0.11396124584919709,
+    "ci_low": -0.14371862100318997,
+    "ci_high": -0.08382521594531787,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.015518021342191308,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|off_policy_s6304|g4|throughput_ratio_vs_1": {
+    "point": -0.15662053079186455,
+    "ci_low": -0.19567015647285685,
+    "ci_high": -0.1217789053241451,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.018987369115603215,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|on_policy_s6304|g2|throughput_ratio_vs_1": {
+    "point": -0.11393987711922449,
+    "ci_low": -0.15612287206915643,
+    "ci_high": -0.07399146903521306,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.021043794719769603,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|on_policy_s6304|g4|throughput_ratio_vs_1": {
+    "point": -0.1350876229260104,
+    "ci_low": -0.18362020949139787,
+    "ci_high": -0.08844078397841075,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.02403760794169025,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|off_policy_s6305|g2|throughput_ratio_vs_1": {
+    "point": -0.10792432927549989,
+    "ci_low": -0.1465753548979283,
+    "ci_high": -0.06885906141092746,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.0197267900831039,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|off_policy_s6305|g4|throughput_ratio_vs_1": {
+    "point": -0.13091178010157056,
+    "ci_low": -0.17106583660710908,
+    "ci_high": -0.0871998106818321,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.021394016522065813,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|on_policy_s6305|g2|throughput_ratio_vs_1": {
+    "point": -0.11158501241322227,
+    "ci_low": -0.14616085710811075,
+    "ci_high": -0.07644283330171271,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.01807087244986019,
+    "p_two_sided_sign": 0.0
+  },
+  "fixed64_ignore_eos|on_policy_s6305|g4|throughput_ratio_vs_1": {
+    "point": -0.14277487261651267,
+    "ci_low": -0.1835261474796528,
+    "ci_high": -0.10007612139354244,
+    "n_units": 24,
+    "n_boot": 5000,
+    "boot_se": 0.021243181029568653,
+    "p_two_sided_sign": 0.0
+  },
+  "g2|ratio|off_policy_s6304 - original": {
+    "point": 0.0018925082981682273,
+    "ci_low": -0.023539756542870303,
+    "ci_high": 0.027928297262745937,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.013108400399292888,
+    "p_two_sided_sign": 0.8676
+  },
+  "g2|ratio|on_policy_s6304 - original": {
+    "point": -0.00026568607386823206,
+    "ci_low": -0.01717693960661689,
+    "ci_high": 0.017147617724688747,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.008759229311920093,
+    "p_two_sided_sign": 0.9804
+  },
+  "g2|ratio|off_policy_s6305 - original": {
+    "point": -0.006449525744587237,
+    "ci_low": -0.025678020694873543,
+    "ci_high": 0.013238559503010358,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.009869060041937891,
+    "p_two_sided_sign": 0.5308
+  },
+  "g2|ratio|on_policy_s6305 - original": {
+    "point": 0.0020123276563341896,
+    "ci_low": -0.016911664641106366,
+    "ci_high": 0.02038673401609591,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.009545297650497936,
+    "p_two_sided_sign": 0.8192
+  },
+  "g2|ratio|on_policy_s6304 - off_policy_s6304": {
+    "point": -0.0021581943720364594,
+    "ci_low": -0.0222151391707919,
+    "ci_high": 0.01837641494838501,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.010283413423819145,
+    "p_two_sided_sign": 0.8208
+  },
+  "g2|ratio|on_policy_s6305 - off_policy_s6305": {
+    "point": 0.008461853400921426,
+    "ci_low": -0.004733676402731368,
+    "ci_high": 0.021768370389228762,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006875638460797692,
+    "p_two_sided_sign": 0.22
+  },
+  "g2|acc|off_policy_s6304 - original": {
+    "point": 0.017717539082247824,
+    "ci_low": 0.005150014521245303,
+    "ci_high": 0.030527770832438707,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006433067880977143,
+    "p_two_sided_sign": 0.006
+  },
+  "g2|acc|on_policy_s6304 - original": {
+    "point": 0.013701285668422991,
+    "ci_low": 0.0013274429936793648,
+    "ci_high": 0.027086741830591735,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006611033922254897,
+    "p_two_sided_sign": 0.0304
+  },
+  "g2|acc|off_policy_s6305 - original": {
+    "point": 0.011345193594015868,
+    "ci_low": -0.0008667728624735719,
+    "ci_high": 0.02452813708864494,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006567666638213239,
+    "p_two_sided_sign": 0.0728
+  },
+  "g2|acc|on_policy_s6305 - original": {
+    "point": 0.007374016753302848,
+    "ci_low": -0.004962537229243799,
+    "ci_high": 0.019687147822070965,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.0062487405587801186,
+    "p_two_sided_sign": 0.224
+  },
+  "g2|acc|on_policy_s6304 - off_policy_s6304": {
+    "point": -0.004016253413824833,
+    "ci_low": -0.012321592820580035,
+    "ci_high": 0.004559984709798337,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.004333323370929777,
+    "p_two_sided_sign": 0.3616
+  },
+  "g2|acc|on_policy_s6305 - off_policy_s6305": {
+    "point": -0.00397117684071302,
+    "ci_low": -0.015598975888432108,
+    "ci_high": 0.006777631738648226,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.005752490054190046,
+    "p_two_sided_sign": 0.4968
+  },
+  "g4|ratio|off_policy_s6304 - original": {
+    "point": 0.0212370829246461,
+    "ci_low": -0.0036277384142839484,
+    "ci_high": 0.04579514612773061,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.012495141269768636,
+    "p_two_sided_sign": 0.0876
+  },
+  "g4|ratio|on_policy_s6304 - original": {
+    "point": 0.0189290170587455,
+    "ci_low": -0.004541865227787317,
+    "ci_high": 0.04261882733492246,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.01188805655610665,
+    "p_two_sided_sign": 0.1064
+  },
+  "g4|ratio|off_policy_s6305 - original": {
+    "point": 0.023958901286243672,
+    "ci_low": -0.0022098464093895844,
+    "ci_high": 0.047614817849554514,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.012695672623934647,
+    "p_two_sided_sign": 0.0716
+  },
+  "g4|ratio|on_policy_s6305 - original": {
+    "point": 0.017572116120730175,
+    "ci_low": -0.002264243779727004,
+    "ci_high": 0.03851536031956806,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.01058195109636851,
+    "p_two_sided_sign": 0.086
+  },
+  "g4|ratio|on_policy_s6304 - off_policy_s6304": {
+    "point": -0.0023080658659005993,
+    "ci_low": -0.021077914687608893,
+    "ci_high": 0.016951799886703367,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.00964504187156397,
+    "p_two_sided_sign": 0.7932
+  },
+  "g4|ratio|on_policy_s6305 - off_policy_s6305": {
+    "point": -0.006386785165513498,
+    "ci_low": -0.027301266169339866,
+    "ci_high": 0.016634781198182763,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.011137832043144561,
+    "p_two_sided_sign": 0.5768
+  },
+  "g4|acc|off_policy_s6304 - original": {
+    "point": 0.022514845043923426,
+    "ci_low": 0.007534958369869266,
+    "ci_high": 0.04001783715699867,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.008401599302905943,
+    "p_two_sided_sign": 0.0052
+  },
+  "g4|acc|on_policy_s6304 - original": {
+    "point": 0.024045903670864233,
+    "ci_low": 0.008910262683299572,
+    "ci_high": 0.040924524128395,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.00803851479622082,
+    "p_two_sided_sign": 0.0008
+  },
+  "g4|acc|off_policy_s6305 - original": {
+    "point": 0.027165255337430638,
+    "ci_low": 0.012647688596473658,
+    "ci_high": 0.042887056513710435,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.00782570849485202,
+    "p_two_sided_sign": 0.0
+  },
+  "g4|acc|on_policy_s6305 - original": {
+    "point": 0.006850017446665135,
+    "ci_low": -0.0051770737527772805,
+    "ci_high": 0.019706037452178766,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.00636941490753871,
+    "p_two_sided_sign": 0.26
+  },
+  "g4|acc|on_policy_s6304 - off_policy_s6304": {
+    "point": 0.0015310586269408066,
+    "ci_low": -0.008670657963262121,
+    "ci_high": 0.012562486014968354,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.005376311333968477,
+    "p_two_sided_sign": 0.786
+  },
+  "g4|acc|on_policy_s6305 - off_policy_s6305": {
+    "point": -0.020315237890765503,
+    "ci_low": -0.035398572525134925,
+    "ci_high": -0.006807715505673326,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.007472968184515475,
+    "p_two_sided_sign": 0.0024
+  }
+}

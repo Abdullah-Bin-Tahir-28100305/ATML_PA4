@@ -1,0 +1,146 @@
+[
+  {
+    "condition": "fp16",
+    "storage_ratio_vs_fp16": 1.0,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.9999977759047955,
+    "measured_prefill2048_ratio": 1.0,
+    "measured_decode_ratio": 1.0,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P1_magnitude_s25",
+    "storage_ratio_vs_fp16": 0.8408632378650293,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.75,
+    "measured_prefill2048_ratio": 1.2086760424782523,
+    "measured_decode_ratio": 1.0086749643146204,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P1_magnitude_s50",
+    "storage_ratio_vs_fp16": 0.6286808883517349,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.5,
+    "measured_prefill2048_ratio": 1.2293207791775203,
+    "measured_decode_ratio": 1.0174625905058177,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P1_magnitude_s75",
+    "storage_ratio_vs_fp16": 0.4164985388384404,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.25,
+    "measured_prefill2048_ratio": 1.1897053283634995,
+    "measured_decode_ratio": 1.0598998803822848,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P2_wanda_s25",
+    "storage_ratio_vs_fp16": 0.8408632378650293,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.75,
+    "measured_prefill2048_ratio": 1.2590882721866932,
+    "measured_decode_ratio": 0.9276815351453299,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P2_wanda_s50",
+    "storage_ratio_vs_fp16": 0.6286808883517349,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.5,
+    "measured_prefill2048_ratio": 1.2350380193289823,
+    "measured_decode_ratio": 0.9969654321035982,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P2_wanda_s75",
+    "storage_ratio_vs_fp16": 0.4164985388384404,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.25,
+    "measured_prefill2048_ratio": 1.170724678132863,
+    "measured_decode_ratio": 0.9988849746181384,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P2_wanda_2of4",
+    "storage_ratio_vs_fp16": 0.6286808883517349,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.5,
+    "measured_prefill2048_ratio": 1.2255431805519188,
+    "measured_decode_ratio": 0.9165934455229696,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P3_s50",
+    "storage_ratio_vs_fp16": 0.6286808883517349,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.5,
+    "measured_prefill2048_ratio": 1.2283478778219021,
+    "measured_decode_ratio": 1.0552038075994166,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "P3_s75",
+    "storage_ratio_vs_fp16": 0.4164985388384404,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.25,
+    "measured_prefill2048_ratio": 1.1798104751392764,
+    "measured_decode_ratio": 1.054649545937476,
+    "measured_peak_mem_ratio": 1.0
+  },
+  {
+    "condition": "Q1_b8",
+    "storage_ratio_vs_fp16": 0.5855814120900962,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.9911083497730147,
+    "measured_prefill2048_ratio": 1.2981998820217733,
+    "measured_decode_ratio": 1.0129996138518582,
+    "measured_peak_mem_ratio": 1.0003809478973935
+  },
+  {
+    "condition": "Q1_b4",
+    "storage_ratio_vs_fp16": 0.3733990625768018,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.8504887253057961,
+    "measured_prefill2048_ratio": 1.2815389777398403,
+    "measured_decode_ratio": 0.9492208472616753,
+    "measured_peak_mem_ratio": 1.000796527421823
+  },
+  {
+    "condition": "Q1_b3",
+    "storage_ratio_vs_fp16": 0.3203534751984782,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.6889366769657082,
+    "measured_prefill2048_ratio": 1.2757695513847056,
+    "measured_decode_ratio": 1.0053822384864763,
+    "measured_peak_mem_ratio": 1.0009696855570016
+  },
+  {
+    "condition": "Q2_b8",
+    "storage_ratio_vs_fp16": 0.5855814120900962,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.9903298569183533,
+    "measured_prefill2048_ratio": 1.3066326109520174,
+    "measured_decode_ratio": 1.01421249820012,
+    "measured_peak_mem_ratio": 1.0009696855570016
+  },
+  {
+    "condition": "Q2_b4",
+    "storage_ratio_vs_fp16": 0.3733990625768018,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.842311768304734,
+    "measured_prefill2048_ratio": 1.2907378511526513,
+    "measured_decode_ratio": 0.9451074814343015,
+    "measured_peak_mem_ratio": 1.0008657906758944
+  },
+  {
+    "condition": "Q2_b3",
+    "storage_ratio_vs_fp16": 0.3203534751984782,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.6745703606760087,
+    "measured_prefill2048_ratio": 1.277729113130794,
+    "measured_decode_ratio": 1.008860101296168,
+    "measured_peak_mem_ratio": 1.000588737659608
+  },
+  {
+    "condition": "Q3_int4budget",
+    "storage_ratio_vs_fp16": 0.3733990625768018,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.8100446355299933,
+    "measured_prefill2048_ratio": 1.2935142265342054,
+    "measured_decode_ratio": 1.008646930941525,
+    "measured_peak_mem_ratio": 1.0002424213892505
+  },
+  {
+    "condition": "Q3_int3budget",
+    "storage_ratio_vs_fp16": 0.3203534751984782,
+    "theoretical_dense_flop_ratio_if_sparse_kernel": 0.6574797307839151,
+    "measured_prefill2048_ratio": 1.2807557737800048,
+    "measured_decode_ratio": 0.9962481163796416,
+    "measured_peak_mem_ratio": 1.0002424213892505
+  }
+]

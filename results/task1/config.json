@@ -1,0 +1,109 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B",
+  "seed": 6304,
+  "sparsities": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "bits": [
+    8,
+    4,
+    3
+  ],
+  "group_size": 128,
+  "p3_candidates": [
+    [
+      "uniform",
+      0.0
+    ],
+    [
+      "owl_block",
+      0.04
+    ],
+    [
+      "owl_block",
+      0.08
+    ],
+    [
+      "owl_block",
+      0.12
+    ],
+    [
+      "owl_block",
+      0.16
+    ],
+    [
+      "wanda_err_proj",
+      0.04
+    ],
+    [
+      "wanda_err_proj",
+      0.08
+    ],
+    [
+      "wanda_err_proj",
+      0.12
+    ],
+    [
+      "wanda_err_proj",
+      0.16
+    ]
+  ],
+  "p3_clip": [
+    0.1,
+    0.85
+  ],
+  "p3_owl_M": 5,
+  "q3_variants": [
+    "rel",
+    "abs",
+    "rel_params"
+  ],
+  "q3_allowed_bits": [
+    2,
+    3,
+    4,
+    8
+  ],
+  "awq_alpha_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "selection_rule": "lowest perplexity on the 32-sequence C4 training development manifest (adaptive candidates only; uniform reported as reference)",
+  "calibration": "128 x 512 C4 train (supplied manifest)",
+  "development": "32 x 512 C4 train (supplied manifest)",
+  "pruning_propagation": "compressed (Wanda reference)",
+  "quant_propagation": "dense/full-precision (AWQ reference)",
+  "hellaswag_full_conditions": [
+    "P1_magnitude_s50",
+    "P2_wanda_s50",
+    "P3_s50",
+    "Q1_b3",
+    "Q1_b4",
+    "Q2_b3",
+    "Q2_b4",
+    "Q3_int3budget",
+    "Q3_int4budget",
+    "fp16"
+  ],
+  "hellaswag_diag_subset": "first 512 of the 2,000 supplied IDs"
+}

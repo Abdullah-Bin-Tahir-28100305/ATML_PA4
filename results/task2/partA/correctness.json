@@ -1,0 +1,1582 @@
+{
+  "tile_sweep": [
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "block": 32,
+      "max_abs_err_vs_fp64": 0.0010694816760405956,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "block": 64,
+      "max_abs_err_vs_fp64": 0.0010694816760405956,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "block": 128,
+      "max_abs_err_vs_fp64": 0.0010694816760405956,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "block": 256,
+      "max_abs_err_vs_fp64": 0.0010694816760405956,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "block": 32,
+      "max_abs_err_vs_fp64": 7.231124651563281e-07,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "block": 64,
+      "max_abs_err_vs_fp64": 6.85859562171709e-07,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "block": 128,
+      "max_abs_err_vs_fp64": 7.033550695201285e-07,
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "block": 256,
+      "max_abs_err_vs_fp64": 6.85859562171709e-07,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp16",
+      "block": 32,
+      "max_abs_err_vs_fp64": 0.0013156676400569722,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp16",
+      "block": 64,
+      "max_abs_err_vs_fp64": 0.0013156676400569722,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp16",
+      "block": 128,
+      "max_abs_err_vs_fp64": 0.0013156676400569722,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp16",
+      "block": 256,
+      "max_abs_err_vs_fp64": 0.0013156676400569722,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp32",
+      "block": 32,
+      "max_abs_err_vs_fp64": 6.839897969124209e-07,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp32",
+      "block": 64,
+      "max_abs_err_vs_fp64": 8.031990864632021e-07,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp32",
+      "block": 128,
+      "max_abs_err_vs_fp64": 8.628037312385928e-07,
+      "finite": true
+    },
+    {
+      "L": 1000,
+      "dtype": "fp32",
+      "block": 256,
+      "max_abs_err_vs_fp64": 1.0416176655647646e-06,
+      "finite": true
+    }
+  ],
+  "vs_fp32_reference": [
+    {
+      "L": 256,
+      "dtype": "fp32_dense_vs_fp64",
+      "method": "dense_fp32",
+      "out_max_abs_err": 7.223974414216627e-07,
+      "grad_max_abs_err": [
+        9.904748772271432e-07,
+        1.6704365819464329e-06,
+        3.3139836093099007e-06
+      ]
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0011273622512817383,
+      "out_mean_abs_err": 6.069795927032828e-05,
+      "grad_max_abs_err": {
+        "q": 0.0015611648559570312,
+        "k": 0.0013964176177978516,
+        "v": 0.0018115043640136719
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00046351514174602926,
+        "k": 0.00046438362915068865,
+        "v": 0.000417893985286355
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 0.001069486141204834,
+      "out_mean_abs_err": 5.400715599535033e-05,
+      "grad_max_abs_err": {
+        "q": 0.0015611648559570312,
+        "k": 0.0016961097717285156,
+        "v": 0.0022649765014648438
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0004334355762694031,
+        "k": 0.00047330110101029277,
+        "v": 0.0004199555260129273
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 0.001069486141204834,
+      "out_mean_abs_err": 5.400715599535033e-05,
+      "grad_max_abs_err": {
+        "q": 0.0021290481090545654,
+        "k": 0.0015640854835510254,
+        "v": 0.002688884735107422
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0003172801516484469,
+        "k": 0.0003101067850366235,
+        "v": 0.0002654877898748964
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 0.0009119510650634766,
+      "out_mean_abs_err": 3.45606058544945e-05,
+      "grad_max_abs_err": {
+        "q": 0.002324342727661133,
+        "k": 0.001951456069946289,
+        "v": 0.0016412734985351562
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0004046193789690733,
+        "k": 0.0003927889629267156,
+        "v": 0.0002890010364353657
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 0.0009119510650634766,
+      "out_mean_abs_err": 3.45606058544945e-05,
+      "grad_max_abs_err": {
+        "q": 0.002324342727661133,
+        "k": 0.001951456069946289,
+        "v": 0.0016412734985351562
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0004046193789690733,
+        "k": 0.0003927889629267156,
+        "v": 0.0002890010364353657
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 0.0009119510650634766,
+      "out_mean_abs_err": 2.4852719434420578e-05,
+      "grad_max_abs_err": {
+        "q": 0.0006842613220214844,
+        "k": 0.0009639263153076172,
+        "v": 0.000965118408203125
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00020608404884114861,
+        "k": 0.00020755753212142736,
+        "v": 0.0002049256581813097
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp16",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 256,
+      "dtype": "fp32_dense_vs_fp64",
+      "method": "dense_fp32",
+      "out_max_abs_err": 7.156618845594043e-07,
+      "grad_max_abs_err": [
+        7.364176424218272e-07,
+        2.5208306384527646e-06,
+        3.0603032943332664e-06
+      ]
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0,
+      "out_mean_abs_err": 0.0,
+      "grad_max_abs_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 5.364418029785156e-07,
+      "out_mean_abs_err": 2.6840694999918924e-08,
+      "grad_max_abs_err": {
+        "q": 7.152557373046875e-07,
+        "k": 1.9073486328125e-06,
+        "v": 2.6226043701171875e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.359542404268723e-07,
+        "k": 4.311534951284557e-07,
+        "v": 3.0284263630164787e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 5.364418029785156e-07,
+      "out_mean_abs_err": 2.6840694999918924e-08,
+      "grad_max_abs_err": {
+        "q": 8.344650268554688e-07,
+        "k": 1.430511474609375e-06,
+        "v": 2.6226043701171875e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 2.7281660663902585e-07,
+        "k": 3.8663250734316534e-07,
+        "v": 3.5627212469080405e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 6.556510925292969e-07,
+      "out_mean_abs_err": 3.0761711400373315e-08,
+      "grad_max_abs_err": {
+        "q": 8.344650268554688e-07,
+        "k": 2.1457672119140625e-06,
+        "v": 2.86102294921875e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.1827534030526294e-07,
+        "k": 4.247751803632127e-07,
+        "v": 3.9566847931382654e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 6.556510925292969e-07,
+      "out_mean_abs_err": 3.0761711400373315e-08,
+      "grad_max_abs_err": {
+        "q": 8.344650268554688e-07,
+        "k": 2.1457672119140625e-06,
+        "v": 2.86102294921875e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.1827534030526294e-07,
+        "k": 4.247751803632127e-07,
+        "v": 3.9566847931382654e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 4.76837158203125e-07,
+      "out_mean_abs_err": 2.4991919644890004e-08,
+      "grad_max_abs_err": {
+        "q": 7.152557373046875e-07,
+        "k": 3.0994415283203125e-06,
+        "v": 9.5367431640625e-07
+      },
+      "grad_rel_fro_err": {
+        "q": 3.0167484510457143e-07,
+        "k": 5.258762030280195e-07,
+        "v": 2.0609739692645235e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 256,
+      "dtype": "fp32",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 512,
+      "dtype": "fp32_dense_vs_fp64",
+      "method": "dense_fp32",
+      "out_max_abs_err": 1.235722162817865e-06,
+      "grad_max_abs_err": [
+        9.698512910549795e-07,
+        2.826808832789851e-06,
+        5.003054194041567e-06
+      ]
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.001273036003112793,
+      "out_mean_abs_err": 4.76789464300964e-05,
+      "grad_max_abs_err": {
+        "q": 0.00290679931640625,
+        "k": 0.0016016960144042969,
+        "v": 0.0020728111267089844
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0004917512414976954,
+        "k": 0.00048797973431646824,
+        "v": 0.00044274143874645233
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 0.0016072988510131836,
+      "out_mean_abs_err": 4.289648131816648e-05,
+      "grad_max_abs_err": {
+        "q": 0.0011512041091918945,
+        "k": 0.001359105110168457,
+        "v": 0.0019822120666503906
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0004648568865377456,
+        "k": 0.0005080782575532794,
+        "v": 0.00046564856893382967
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 0.0016072988510131836,
+      "out_mean_abs_err": 4.289648131816648e-05,
+      "grad_max_abs_err": {
+        "q": 0.0013800859451293945,
+        "k": 0.0013997554779052734,
+        "v": 0.0023953914642333984
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0002852878242265433,
+        "k": 0.00027853474603034556,
+        "v": 0.00026185958995483816
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 0.0009517669677734375,
+      "out_mean_abs_err": 2.630339986353647e-05,
+      "grad_max_abs_err": {
+        "q": 0.0010946255642920732,
+        "k": 0.0012640953063964844,
+        "v": 0.0018334388732910156
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0003728873562067747,
+        "k": 0.000371997564798221,
+        "v": 0.0002893183846026659
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 0.0009517669677734375,
+      "out_mean_abs_err": 2.630339986353647e-05,
+      "grad_max_abs_err": {
+        "q": 0.0010946255642920732,
+        "k": 0.0012640953063964844,
+        "v": 0.0018334388732910156
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0003728873562067747,
+        "k": 0.000371997564798221,
+        "v": 0.0002893183846026659
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 0.0009517669677734375,
+      "out_mean_abs_err": 1.853152753028553e-05,
+      "grad_max_abs_err": {
+        "q": 0.00099945068359375,
+        "k": 0.0009553432464599609,
+        "v": 0.0018334388732910156
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00020871611195616424,
+        "k": 0.00020761751511599869,
+        "v": 0.00020826577383559197
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp16",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 512,
+      "dtype": "fp32_dense_vs_fp64",
+      "method": "dense_fp32",
+      "out_max_abs_err": 8.308544496848924e-07,
+      "grad_max_abs_err": [
+        1.3172540280770306e-06,
+        2.656659077171497e-06,
+        4.5370538890310286e-06
+      ]
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0,
+      "out_mean_abs_err": 0.0,
+      "grad_max_abs_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 6.556510925292969e-07,
+      "out_mean_abs_err": 2.59989541007144e-08,
+      "grad_max_abs_err": {
+        "q": 8.344650268554688e-07,
+        "k": 3.0994415283203125e-06,
+        "v": 3.5762786865234375e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.737387714863871e-07,
+        "k": 5.800737881145324e-07,
+        "v": 4.789268928107049e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 6.556510925292969e-07,
+      "out_mean_abs_err": 2.59989541007144e-08,
+      "grad_max_abs_err": {
+        "q": 9.5367431640625e-07,
+        "k": 3.0994415283203125e-06,
+        "v": 3.814697265625e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.1283479984267615e-07,
+        "k": 5.405004799285962e-07,
+        "v": 5.184625138099364e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 7.748603820800781e-07,
+      "out_mean_abs_err": 3.063787090695769e-08,
+      "grad_max_abs_err": {
+        "q": 9.5367431640625e-07,
+        "k": 2.86102294921875e-06,
+        "v": 4.5299530029296875e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.71362034456979e-07,
+        "k": 5.637486424348026e-07,
+        "v": 5.441225994218257e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 7.748603820800781e-07,
+      "out_mean_abs_err": 3.063787090695769e-08,
+      "grad_max_abs_err": {
+        "q": 9.5367431640625e-07,
+        "k": 2.86102294921875e-06,
+        "v": 4.5299530029296875e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.7134731201149407e-07,
+        "k": 5.637486424348026e-07,
+        "v": 5.441225994218257e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 4.76837158203125e-07,
+      "out_mean_abs_err": 2.1016543172436286e-08,
+      "grad_max_abs_err": {
+        "q": 1.430511474609375e-06,
+        "k": 4.291534423828125e-06,
+        "v": 9.5367431640625e-07
+      },
+      "grad_rel_fro_err": {
+        "q": 3.5535143183551554e-07,
+        "k": 7.338852583416156e-07,
+        "v": 2.3197851817258197e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 512,
+      "dtype": "fp32",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32_dense_vs_fp64",
+      "method": "dense_fp32",
+      "out_max_abs_err": 7.163682820277018e-07,
+      "grad_max_abs_err": [
+        9.551141642027972e-07,
+        4.7746922309244155e-06,
+        6.790540814538559e-06
+      ]
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0015816688537597656,
+      "out_mean_abs_err": 3.606542668421753e-05,
+      "grad_max_abs_err": {
+        "q": 0.0016303062438964844,
+        "k": 0.0018010139465332031,
+        "v": 0.002078533172607422
+      },
+      "grad_rel_fro_err": {
+        "q": 0.000510775251314044,
+        "k": 0.0005110682104714215,
+        "v": 0.00045141353621147573
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 0.0013310909271240234,
+      "out_mean_abs_err": 3.2630880014039576e-05,
+      "grad_max_abs_err": {
+        "q": 0.0012774467468261719,
+        "k": 0.0022351741790771484,
+        "v": 0.002078533172607422
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0005112085491418839,
+        "k": 0.00055271468590945,
+        "v": 0.0004910823190584779
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 0.0013310909271240234,
+      "out_mean_abs_err": 3.2630880014039576e-05,
+      "grad_max_abs_err": {
+        "q": 0.001307453028857708,
+        "k": 0.0014719963073730469,
+        "v": 0.001960277557373047
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00028219979139976203,
+        "k": 0.00026864351821132004,
+        "v": 0.00025110444403253496
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 0.0010848045349121094,
+      "out_mean_abs_err": 1.938213245011866e-05,
+      "grad_max_abs_err": {
+        "q": 0.001311267726123333,
+        "k": 0.0017170906066894531,
+        "v": 0.002078533172607422
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00037702536792494357,
+        "k": 0.00036931532667949796,
+        "v": 0.00028520592604763806
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 0.0010848045349121094,
+      "out_mean_abs_err": 1.938213245011866e-05,
+      "grad_max_abs_err": {
+        "q": 0.001311267726123333,
+        "k": 0.0017170906066894531,
+        "v": 0.002078533172607422
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0003770254261326045,
+        "k": 0.00036931532667949796,
+        "v": 0.00028520592604763806
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 0.0008683204650878906,
+      "out_mean_abs_err": 1.3410935935098678e-05,
+      "grad_max_abs_err": {
+        "q": 0.0006756782531738281,
+        "k": 0.0007956027984619141,
+        "v": 0.0018277168273925781
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00020663220493588597,
+        "k": 0.00020708184456452727,
+        "v": 0.00020642160961870104
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp16",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32_dense_vs_fp64",
+      "method": "dense_fp32",
+      "out_max_abs_err": 7.938751315217374e-07,
+      "grad_max_abs_err": [
+        1.893178899647907e-06,
+        5.623705752633157e-06,
+        6.2193666257037705e-06
+      ]
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0,
+      "out_mean_abs_err": 0.0,
+      "grad_max_abs_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 5.662441253662109e-07,
+      "out_mean_abs_err": 2.4634331907691376e-08,
+      "grad_max_abs_err": {
+        "q": 7.152557373046875e-07,
+        "k": 4.76837158203125e-06,
+        "v": 5.9604644775390625e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 4.437085294739518e-07,
+        "k": 7.871427669670084e-07,
+        "v": 7.232891903186101e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 5.662441253662109e-07,
+      "out_mean_abs_err": 2.4634331907691376e-08,
+      "grad_max_abs_err": {
+        "q": 1.6808210148155922e-06,
+        "k": 5.7220458984375e-06,
+        "v": 5.9604644775390625e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 3.9643626337237947e-07,
+        "k": 7.61895137202373e-07,
+        "v": 7.51978404878173e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 5.662441253662109e-07,
+      "out_mean_abs_err": 3.017759553358701e-08,
+      "grad_max_abs_err": {
+        "q": 1.6808210148155922e-06,
+        "k": 5.9604644775390625e-06,
+        "v": 6.198883056640625e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 4.756106761760748e-07,
+        "k": 7.772553090035217e-07,
+        "v": 7.715722176726558e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 5.662441253662109e-07,
+      "out_mean_abs_err": 3.017759553358701e-08,
+      "grad_max_abs_err": {
+        "q": 1.6808210148155922e-06,
+        "k": 5.9604644775390625e-06,
+        "v": 6.198883056640625e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 4.755889904117794e-07,
+        "k": 7.772553090035217e-07,
+        "v": 7.715722176726558e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 4.76837158203125e-07,
+      "out_mean_abs_err": 1.757328504936595e-08,
+      "grad_max_abs_err": {
+        "q": 1.2814998626708984e-06,
+        "k": 4.76837158203125e-06,
+        "v": 1.1920928955078125e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 4.539024587302265e-07,
+        "k": 1.0191077990384656e-06,
+        "v": 2.642816241404944e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 1024,
+      "dtype": "fp32",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0016252994537353516,
+      "out_mean_abs_err": 2.716617746045813e-05,
+      "grad_max_abs_err": {
+        "q": 0.001086890697479248,
+        "k": 0.001298069953918457,
+        "v": 0.0021467208862304688
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0005183771718293428,
+        "k": 0.0005221590981818736,
+        "v": 0.00046417422709055245
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 0.0016252994537353516,
+      "out_mean_abs_err": 2.4668308469699696e-05,
+      "grad_max_abs_err": {
+        "q": 0.001101374626159668,
+        "k": 0.0015581846237182617,
+        "v": 0.0029430389404296875
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0005550777423195541,
+        "k": 0.0005917562521062791,
+        "v": 0.0005302217323333025
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 0.0016252994537353516,
+      "out_mean_abs_err": 2.4668308469699696e-05,
+      "grad_max_abs_err": {
+        "q": 0.001727461814880371,
+        "k": 0.0019124746322631836,
+        "v": 0.0027008056640625
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0002736880269367248,
+        "k": 0.000262607034528628,
+        "v": 0.00024863844737410545
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 0.0009043216705322266,
+      "out_mean_abs_err": 1.4351609934237786e-05,
+      "grad_max_abs_err": {
+        "q": 0.0012799501419067383,
+        "k": 0.0013387203216552734,
+        "v": 0.0021467208862304688
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0003792877250816673,
+        "k": 0.00037350034108385444,
+        "v": 0.0002886183501686901
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 0.0009043216705322266,
+      "out_mean_abs_err": 1.4351609934237786e-05,
+      "grad_max_abs_err": {
+        "q": 0.0012799501419067383,
+        "k": 0.0013387203216552734,
+        "v": 0.0021467208862304688
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00037928487290628254,
+        "k": 0.00037350034108385444,
+        "v": 0.0002886183501686901
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 0.0009043216705322266,
+      "out_mean_abs_err": 9.748426236910746e-06,
+      "grad_max_abs_err": {
+        "q": 0.0008196830749511719,
+        "k": 0.0008158683776855469,
+        "v": 0.0017595291137695312
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00020864173711743206,
+        "k": 0.000206270458875224,
+        "v": 0.0002077837270917371
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp16",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0,
+      "out_mean_abs_err": 0.0,
+      "grad_max_abs_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 7.152557373046875e-07,
+      "out_mean_abs_err": 2.3562037654301093e-08,
+      "grad_max_abs_err": {
+        "q": 1.430511474609375e-06,
+        "k": 6.9141387939453125e-06,
+        "v": 1.1920928955078125e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 5.175190267436847e-07,
+        "k": 1.0959047358483076e-06,
+        "v": 1.0268465757690137e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 7.152557373046875e-07,
+      "out_mean_abs_err": 2.3562037654301093e-08,
+      "grad_max_abs_err": {
+        "q": 1.0926336244665436e-06,
+        "k": 6.198883056640625e-06,
+        "v": 1.1920928955078125e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 4.755612508233753e-07,
+        "k": 1.076648572961858e-06,
+        "v": 1.0504344345463323e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 7.748603820800781e-07,
+      "out_mean_abs_err": 3.0062540901099055e-08,
+      "grad_max_abs_err": {
+        "q": 1.0926336244665436e-06,
+        "k": 7.3909759521484375e-06,
+        "v": 1.0967254638671875e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 5.890295824428904e-07,
+        "k": 1.0908710237345076e-06,
+        "v": 1.0639341780915856e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 7.748603820800781e-07,
+      "out_mean_abs_err": 3.0062540901099055e-08,
+      "grad_max_abs_err": {
+        "q": 1.0926336244665436e-06,
+        "k": 7.3909759521484375e-06,
+        "v": 1.0967254638671875e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 5.888712166779442e-07,
+        "k": 1.0908710237345076e-06,
+        "v": 1.0639341780915856e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 6.556510925292969e-07,
+      "out_mean_abs_err": 1.4552449911775511e-08,
+      "grad_max_abs_err": {
+        "q": 1.2516975402832031e-06,
+        "k": 9.894371032714844e-06,
+        "v": 1.1920928955078125e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 5.712388428946724e-07,
+        "k": 1.476408669986995e-06,
+        "v": 2.9811698709636403e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 2048,
+      "dtype": "fp32",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0016222000122070312,
+      "out_mean_abs_err": 1.9952318325522356e-05,
+      "grad_max_abs_err": {
+        "q": 0.0013058185577392578,
+        "k": 0.0018274784088134766,
+        "v": 0.0014426708221435547
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0005282479687593877,
+        "k": 0.0005334904417395592,
+        "v": 0.00047282601008191705
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 0.0012497901916503906,
+      "out_mean_abs_err": 1.8182250641984865e-05,
+      "grad_max_abs_err": {
+        "q": 0.0012500286102294922,
+        "k": 0.0020787715911865234,
+        "v": 0.002998828887939453
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0006156970630399883,
+        "k": 0.0006498374277725816,
+        "v": 0.0005778611521236598
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 0.0012497901916503906,
+      "out_mean_abs_err": 1.8182250641984865e-05,
+      "grad_max_abs_err": {
+        "q": 0.001275181770324707,
+        "k": 0.0016281604766845703,
+        "v": 0.002998828887939453
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00026702263858169317,
+        "k": 0.0002581799344625324,
+        "v": 0.00023641025472898036
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 0.0009236335754394531,
+      "out_mean_abs_err": 1.0474117516423576e-05,
+      "grad_max_abs_err": {
+        "q": 0.0018591880798339844,
+        "k": 0.0018367767333984375,
+        "v": 0.0014247894287109375
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00037667143624275923,
+        "k": 0.0003725794667843729,
+        "v": 0.00028881803154945374
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 0.0009236335754394531,
+      "out_mean_abs_err": 1.0474117516423576e-05,
+      "grad_max_abs_err": {
+        "q": 0.0018591880798339844,
+        "k": 0.0018367767333984375,
+        "v": 0.0014247894287109375
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0003766776935663074,
+        "k": 0.0003725794667843729,
+        "v": 0.00028881803154945374
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 0.0009236335754394531,
+      "out_mean_abs_err": 7.022509635135066e-06,
+      "grad_max_abs_err": {
+        "q": 0.0007030963897705078,
+        "k": 0.0009202957153320312,
+        "v": 0.0014247894287109375
+      },
+      "grad_rel_fro_err": {
+        "q": 0.00020709481032099575,
+        "k": 0.0002078741235891357,
+        "v": 0.00020705480710603297
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp16",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "dense",
+      "status": "ok",
+      "out_max_abs_err": 0.0,
+      "out_mean_abs_err": 0.0,
+      "grad_max_abs_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "grad_rel_fro_err": {
+        "q": 0.0,
+        "k": 0.0,
+        "v": 0.0
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "tiled_autograd",
+      "status": "ok",
+      "out_max_abs_err": 7.748603820800781e-07,
+      "out_mean_abs_err": 2.270815357974243e-08,
+      "grad_max_abs_err": {
+        "q": 9.238719940185547e-07,
+        "k": 9.775161743164062e-06,
+        "v": 1.33514404296875e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 6.254706477193395e-07,
+        "k": 1.5316611552407267e-06,
+        "v": 1.4940990240575047e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "status": "ok",
+      "out_max_abs_err": 7.748603820800781e-07,
+      "out_mean_abs_err": 2.270815357974243e-08,
+      "grad_max_abs_err": {
+        "q": 1.0281801223754883e-06,
+        "k": 1.0251998901367188e-05,
+        "v": 1.2874603271484375e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 5.959964823887276e-07,
+        "k": 1.5254132677000598e-06,
+        "v": 1.5136382671698811e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "status": "ok",
+      "out_max_abs_err": 7.897615432739258e-07,
+      "out_mean_abs_err": 3.000494430693834e-08,
+      "grad_max_abs_err": {
+        "q": 1.1026859283447266e-06,
+        "k": 1.049041748046875e-05,
+        "v": 1.239776611328125e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 7.491498763556592e-07,
+        "k": 1.5335316447817604e-06,
+        "v": 1.5291591353161493e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "sdpa_flash",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "sdpa_efficient",
+      "status": "ok",
+      "out_max_abs_err": 7.897615432739258e-07,
+      "out_mean_abs_err": 3.000494430693834e-08,
+      "grad_max_abs_err": {
+        "q": 1.1026859283447266e-06,
+        "k": 1.049041748046875e-05,
+        "v": 1.239776611328125e-05
+      },
+      "grad_rel_fro_err": {
+        "q": 7.488753226425615e-07,
+        "k": 1.5335316447817604e-06,
+        "v": 1.5291591353161493e-06
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "status": "ok",
+      "out_max_abs_err": 5.364418029785156e-07,
+      "out_mean_abs_err": 1.1953492418115275e-08,
+      "grad_max_abs_err": {
+        "q": 1.430511474609375e-06,
+        "k": 1.0132789611816406e-05,
+        "v": 1.6689300537109375e-06
+      },
+      "grad_rel_fro_err": {
+        "q": 7.377959150289826e-07,
+        "k": 2.081323145830538e-06,
+        "v": 3.4031270956802473e-07
+      },
+      "finite": true
+    },
+    {
+      "L": 4096,
+      "dtype": "fp32",
+      "method": "sdpa_cudnn",
+      "status": "unsupported: RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "L": 8192,
+      "dtype": "fp16",
+      "status": "reference OOM (dense FP32 infeasible)"
+    },
+    {
+      "L": 8192,
+      "dtype": "fp32",
+      "status": "reference OOM (dense FP32 infeasible)"
+    }
+  ],
+  "causality": [
+    {
+      "dtype": "fp16",
+      "method": "dense",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 22.09375
+    },
+    {
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 22.09375
+    },
+    {
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 22.09375
+    },
+    {
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 22.09375
+    },
+    {
+      "dtype": "fp32",
+      "method": "dense",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 21.7706356048584
+    },
+    {
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 21.77063751220703
+    },
+    {
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 21.770631790161133
+    },
+    {
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "max_change_past_outputs": 0.0,
+      "max_change_future_outputs": 21.770631790161133
+    }
+  ],
+  "edge_cases": [
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp16",
+      "method": "dense",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.05708527299776556
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp16",
+      "method": "tiled_recompute",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.05610871049776556
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp16",
+      "method": "sdpa_default",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.001073905419888277
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp16",
+      "method": "sdpa_math",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.000976685990888626
+    },
+    {
+      "case": "all-masked query row",
+      "dtype": "fp16",
+      "dense_row_output_abs_max": 0.0,
+      "dense_convention": "fully masked rows return 0",
+      "sdpa_boolean_mask_row": {
+        "finite": true,
+        "abs_max": 0.0
+      }
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp32",
+      "method": "dense",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.00033629251322508935
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp32",
+      "method": "tiled_recompute",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.0003363074143862832
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp32",
+      "method": "sdpa_default",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.0003233583053088296
+    },
+    {
+      "case": "extreme scores (q scaled)",
+      "dtype": "fp32",
+      "method": "sdpa_math",
+      "finite": true,
+      "max_abs_err_vs_fp64": 0.00027733122241380137
+    },
+    {
+      "case": "all-masked query row",
+      "dtype": "fp32",
+      "dense_row_output_abs_max": 0.0,
+      "dense_convention": "fully masked rows return 0",
+      "sdpa_boolean_mask_row": {
+        "finite": true,
+        "abs_max": 0.0
+      }
+    }
+  ]
+}

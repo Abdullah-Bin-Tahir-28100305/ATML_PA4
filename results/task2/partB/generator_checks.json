@@ -1,0 +1,13 @@
+{
+  "frozen_test_rows_regenerated_and_validated": 576,
+  "far_min": 128,
+  "far_max": 250,
+  "far_fraction_not_div4": 0.74462890625,
+  "far_fraction_exactly_128": 0.009033203125,
+  "near_max": 63,
+  "queries_per_regime": {
+    "near": 28672,
+    "far": 28672,
+    "mixed": 28672
+  }
+}

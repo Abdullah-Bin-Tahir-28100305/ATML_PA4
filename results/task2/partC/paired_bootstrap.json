@@ -1,0 +1,183 @@
+{
+  "unit": "prompt (n=180), 10,000 resamples; accuracy diff as fraction",
+  "evict_sink_recent - fp16_full [correct]": {
+    "point": -0.6666666666666667,
+    "ci_low": -0.7333333333333334,
+    "ci_high": -0.6,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.035210181946822,
+    "p_two_sided_sign": 0.0
+  },
+  "evict_sink_recent - fp16_full [answer_nll]": {
+    "point": 9.160355521277253,
+    "ci_low": 8.192462776624602,
+    "ci_high": 10.139154828386356,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.49871962049372986,
+    "p_two_sided_sign": 0.0
+  },
+  "evict_question - fp16_full [correct]": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.0,
+    "p_two_sided_sign": 2.0
+  },
+  "evict_question - fp16_full [answer_nll]": {
+    "point": -0.0006639816164452994,
+    "ci_low": -0.0014419579006385505,
+    "ci_high": -4.016546675605492e-05,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.0003611052024714534,
+    "p_two_sided_sign": 0.0368
+  },
+  "int4_tokenwise - fp16_full [correct]": {
+    "point": -1.0,
+    "ci_low": -1.0,
+    "ci_high": -1.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.0,
+    "p_two_sided_sign": 0.0
+  },
+  "int4_tokenwise - fp16_full [answer_nll]": {
+    "point": 21.796173832396015,
+    "ci_low": 21.17676674153334,
+    "ci_high": 22.454099350604178,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.32723949026005533,
+    "p_two_sided_sign": 0.0
+  },
+  "int4_channelK_tokenV - fp16_full [correct]": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.0,
+    "p_two_sided_sign": 2.0
+  },
+  "int4_channelK_tokenV - fp16_full [answer_nll]": {
+    "point": 0.0032763720956508115,
+    "ci_low": 0.0021114546658908585,
+    "ci_high": 0.004527613329476783,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.0006207211403624353,
+    "p_two_sided_sign": 0.0
+  },
+  "hybrid_q_int2 - fp16_full [correct]": {
+    "point": -0.011111111111111072,
+    "ci_low": -0.02777777777777779,
+    "ci_high": 0.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.00776187254515827,
+    "p_two_sided_sign": 0.2626
+  },
+  "hybrid_q_int2 - fp16_full [answer_nll]": {
+    "point": 0.03650672173939205,
+    "ci_low": 0.010080589082762244,
+    "ci_high": 0.07604333153504639,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.01769277647167684,
+    "p_two_sided_sign": 0.0
+  },
+  "evict_question - evict_sink_recent [correct]": {
+    "point": 0.6666666666666667,
+    "ci_low": 0.6,
+    "ci_high": 0.7333333333333334,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.035210181946822,
+    "p_two_sided_sign": 0.0
+  },
+  "evict_question - evict_sink_recent [answer_nll]": {
+    "point": -9.1610195028937,
+    "ci_low": -10.139502402014912,
+    "ci_high": -8.19370075889188,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.4986813132647176,
+    "p_two_sided_sign": 0.0
+  },
+  "evict_question - evict_sink_recent [evidence_retained_fraction]": {
+    "point": 0.6666666666666667,
+    "ci_low": 0.6,
+    "ci_high": 0.7333333333333334,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.035210181946822,
+    "p_two_sided_sign": 0.0
+  },
+  "int4_channelK_tokenV - int4_tokenwise [correct]": {
+    "point": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.0,
+    "p_two_sided_sign": 0.0
+  },
+  "int4_channelK_tokenV - int4_tokenwise [answer_nll]": {
+    "point": -21.792897460300363,
+    "ci_low": -22.450340513151264,
+    "ci_high": -21.17277786616326,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.3273205372734197,
+    "p_two_sided_sign": 0.0
+  },
+  "hybrid_q_int2 - evict_question [correct]": {
+    "point": -0.011111111111111072,
+    "ci_low": -0.02777777777777779,
+    "ci_high": 0.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.00776187254515827,
+    "p_two_sided_sign": 0.2626
+  },
+  "hybrid_q_int2 - evict_question [answer_nll]": {
+    "point": 0.03717070335583735,
+    "ci_low": 0.010581774584829368,
+    "ci_high": 0.07693352375225611,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.01773198466132598,
+    "p_two_sided_sign": 0.0
+  },
+  "hybrid_q_int2 - evict_question [evidence_retained_fraction]": {
+    "point": -0.006172839506172867,
+    "ci_low": -0.00987654320987652,
+    "ci_high": -0.0024691358024692134,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.001899439357012517,
+    "p_two_sided_sign": 0.0
+  },
+  "hybrid_q_int2 - int4_channelK_tokenV [correct]": {
+    "point": -0.011111111111111072,
+    "ci_low": -0.02777777777777779,
+    "ci_high": 0.0,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.00776187254515827,
+    "p_two_sided_sign": 0.2626
+  },
+  "hybrid_q_int2 - int4_channelK_tokenV [answer_nll]": {
+    "point": 0.03323034964374124,
+    "ci_low": 0.006556718106981457,
+    "ci_high": 0.07278420369502177,
+    "n_units": 180,
+    "n_boot": 10000,
+    "boot_se": 0.017716595565523276,
+    "p_two_sided_sign": 0.0006
+  }
+}

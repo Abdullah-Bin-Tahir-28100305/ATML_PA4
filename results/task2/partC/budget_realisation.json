@@ -1,0 +1,22 @@
+{
+  "evict_sink_recent": {
+    "fraction_of_fp16_bytes_min": 0.28088849429884855,
+    "fraction_of_fp16_bytes_max": 0.29734898424720557
+  },
+  "evict_question": {
+    "fraction_of_fp16_bytes_min": 0.28088849429884855,
+    "fraction_of_fp16_bytes_max": 0.29734898424720557
+  },
+  "int4_tokenwise": {
+    "fraction_of_fp16_bytes_min": 0.28125,
+    "fraction_of_fp16_bytes_max": 0.29770992366412213
+  },
+  "int4_channelK_tokenV": {
+    "fraction_of_fp16_bytes_min": 0.28125,
+    "fraction_of_fp16_bytes_max": 0.29770992366412213
+  },
+  "hybrid_q_int2": {
+    "fraction_of_fp16_bytes_min": 0.27210663102889193,
+    "fraction_of_fp16_bytes_max": 0.2865339862498652
+  }
+}

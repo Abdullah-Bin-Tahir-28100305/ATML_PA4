@@ -1,0 +1,22 @@
+{
+  "P3_s50 vs P2_wanda_s50 zeroed eligible weights": {
+    "a": 655097856,
+    "b": 655097856,
+    "equal": true
+  },
+  "P3_s75 vs P2_wanda_s75 zeroed eligible weights": {
+    "a": 982646784,
+    "b": 982646784,
+    "equal": true
+  },
+  "Q3_int4budget vs Q2_b4 total packed bytes": {
+    "a": 1152842948,
+    "b": 1152842948,
+    "a_le_b": true
+  },
+  "Q3_int3budget vs Q2_b3 total packed bytes": {
+    "a": 989068484,
+    "b": 989068484,
+    "a_le_b": true
+  }
+}

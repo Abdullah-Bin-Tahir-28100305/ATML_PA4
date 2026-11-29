@@ -1,0 +1,57 @@
+{
+  "note": "independent samples of the same target-prefix law; paired by prompt only",
+  "response_length": {
+    "teacher_mean": 102.875,
+    "spec_mean": 98.73333333333333,
+    "original_draft_mean": 109.375,
+    "mannwhitney_teacher_vs_spec_p": 0.6905583184581127,
+    "mannwhitney_teacher_vs_draft_p": 0.8431746213618594,
+    "eos_rate_teacher": 0.5833333333333334,
+    "eos_rate_spec": 0.6416666666666667
+  },
+  "exp_accept_teacher_minus_spec[original]": {
+    "point": 0.0001164286203417797,
+    "ci_low": -0.012083149467277749,
+    "ci_high": 0.012588751268290349,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.0063013685914228975,
+    "p_two_sided_sign": 0.968
+  },
+  "exp_accept_teacher_minus_spec[off_policy_s6304]": {
+    "point": -0.0038610495167128445,
+    "ci_low": -0.01622119060382827,
+    "ci_high": 0.008843544334268918,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006328374968768502,
+    "p_two_sided_sign": 0.5364
+  },
+  "exp_accept_teacher_minus_spec[off_policy_s6305]": {
+    "point": -0.003963529657730391,
+    "ci_low": -0.01610165230295918,
+    "ci_high": 0.008758961268553996,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006308207333713797,
+    "p_two_sided_sign": 0.5252
+  },
+  "exp_accept_teacher_minus_spec[on_policy_s6304]": {
+    "point": -0.0024853668293662867,
+    "ci_low": -0.014677301816605723,
+    "ci_high": 0.010310275631696179,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006322812193206474,
+    "p_two_sided_sign": 0.7
+  },
+  "exp_accept_teacher_minus_spec[on_policy_s6305]": {
+    "point": 0.00027217315341665493,
+    "ci_low": -0.011306914709028755,
+    "ci_high": 0.012359609028462707,
+    "n_units": 120,
+    "n_boot": 5000,
+    "boot_se": 0.006066463718379899,
+    "p_two_sided_sign": 0.9696
+  }
+}

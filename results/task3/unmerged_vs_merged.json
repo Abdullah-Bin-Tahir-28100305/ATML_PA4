@@ -1,0 +1,10 @@
+{
+  "unmerged_peft": {
+    "mean_draft_ms_per_round": 196.7656588443911,
+    "mean_latency_s": 4.059916685957735
+  },
+  "merged": {
+    "mean_draft_ms_per_round": 118.41084538403857,
+    "mean_latency_s": 2.7654892872498444
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "n_eligible_matrices": 196,
+  "expected": 196,
+  "pass_count": true,
+  "names_unique": true,
+  "tied_lm_head_embedding": true,
+  "embedding_not_eligible": true,
+  "parameter_accounting": {
+    "n_eligible": 1310195712,
+    "n_excluded_unique": 233518592,
+    "excluded_breakdown": {
+      "model.embed_tokens.weight": 233373696,
+      "q_proj": 43008,
+      "k_proj": 7168,
+      "v_proj": 7168,
+      "input_layernorm": 43008,
+      "post_attention_layernorm": 43008,
+      "model.norm.weight": 1536
+    },
+    "tied_lm_head_embedding": true,
+    "n_eligible_tensors": 196
+  },
+  "biases_excluded": [
+    "q_proj",
+    "k_proj",
+    "v_proj"
+  ]
+}

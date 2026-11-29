@@ -1,0 +1,114 @@
+{
+  "rule": "lowest perplexity on the 32-sequence C4 training development manifest (adaptive candidates only; uniform reported as reference)",
+  "selected": {
+    "int4": {
+      "variant": "abs",
+      "dev_ppl": 13.64191053294996,
+      "uniform_dev_ppl": 13.137094681882983
+    },
+    "int3": {
+      "variant": "rel_params",
+      "dev_ppl": 20.23833282453196,
+      "uniform_dev_ppl": 16.86485609050363
+    }
+  },
+  "candidates": [
+    {
+      "budget": "int4",
+      "variant": "uniform(Q2)",
+      "dev_ppl": 13.137094681882983,
+      "eligible_packed_bytes": 685805568
+    },
+    {
+      "budget": "int4",
+      "variant": "rel",
+      "dev_ppl": 14.829835878970778,
+      "eligible_packed_bytes": 685805568,
+      "budget_eligible_bytes": 685805568,
+      "avg_bits": 4.0,
+      "bit_histogram": {
+        "2": 3,
+        "3": 17,
+        "4": 97,
+        "8": 79
+      }
+    },
+    {
+      "budget": "int4",
+      "variant": "abs",
+      "dev_ppl": 13.64191053294996,
+      "eligible_packed_bytes": 685805568,
+      "budget_eligible_bytes": 685805568,
+      "avg_bits": 4.0,
+      "bit_histogram": {
+        "2": 1,
+        "3": 28,
+        "4": 152,
+        "8": 15
+      }
+    },
+    {
+      "budget": "int4",
+      "variant": "rel_params",
+      "dev_ppl": 14.138473772205614,
+      "eligible_packed_bytes": 685805568,
+      "budget_eligible_bytes": 685805568,
+      "avg_bits": 4.0,
+      "bit_histogram": {
+        "2": 2,
+        "3": 3,
+        "4": 177,
+        "8": 14
+      }
+    },
+    {
+      "budget": "int3",
+      "variant": "uniform(Q2)",
+      "dev_ppl": 16.86485609050363,
+      "eligible_packed_bytes": 522031104
+    },
+    {
+      "budget": "int3",
+      "variant": "rel",
+      "dev_ppl": 21.572403519843895,
+      "eligible_packed_bytes": 521932800,
+      "budget_eligible_bytes": 522031104,
+      "avg_bits": 2.9993997599039615,
+      "bit_histogram": {
+        "2": 14,
+        "3": 72,
+        "4": 83,
+        "8": 27
+      }
+    },
+    {
+      "budget": "int3",
+      "variant": "abs",
+      "dev_ppl": 99.22463019116385,
+      "eligible_packed_bytes": 522031104,
+      "budget_eligible_bytes": 522031104,
+      "avg_bits": 3.0,
+      "bit_histogram": {
+        "2": 41,
+        "3": 94,
+        "4": 61,
+        "8": 0
+      }
+    },
+    {
+      "budget": "int3",
+      "variant": "rel_params",
+      "dev_ppl": 20.23833282453196,
+      "eligible_packed_bytes": 522031104,
+      "budget_eligible_bytes": 522031104,
+      "avg_bits": 3.0,
+      "bit_histogram": {
+        "2": 11,
+        "3": 147,
+        "4": 38,
+        "8": 0
+      }
+    }
+  ],
+  "selected_before_test_utc": "2026-11-28T13:57:23Z"
+}

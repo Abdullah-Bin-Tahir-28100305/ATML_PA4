@@ -1,0 +1,10 @@
+{"draft": "original", "rep": 0, "load_and_warmup_s": 7.468524096000692, "warmup_pairs": 2}
+{"draft": "off_policy_s6304", "rep": 0, "load_and_warmup_s": 6.91000795599939, "warmup_pairs": 2}
+{"draft": "on_policy_s6304", "rep": 0, "load_and_warmup_s": 6.723961390000113, "warmup_pairs": 2}
+{"draft": "off_policy_s6305", "rep": 0, "load_and_warmup_s": 6.534584679000545, "warmup_pairs": 2}
+{"draft": "on_policy_s6305", "rep": 0, "load_and_warmup_s": 7.292274919000192, "warmup_pairs": 2}
+{"draft": "on_policy_s6305", "rep": 1, "load_and_warmup_s": 5.511156189000758, "warmup_pairs": 2}
+{"draft": "off_policy_s6305", "rep": 1, "load_and_warmup_s": 6.536743385000591, "warmup_pairs": 2}
+{"draft": "on_policy_s6304", "rep": 1, "load_and_warmup_s": 7.029137893001462, "warmup_pairs": 2}
+{"draft": "off_policy_s6304", "rep": 1, "load_and_warmup_s": 6.579516158999468, "warmup_pairs": 2}
+{"draft": "original", "rep": 1, "load_and_warmup_s": 5.700518367000768, "warmup_pairs": 2}

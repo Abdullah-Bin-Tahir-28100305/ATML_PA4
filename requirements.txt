@@ -1,0 +1,10 @@
+# PyTorch: use the CUDA build preinstalled in the Colab runtime (version is recorded in results/*/environment.json)
+transformers==4.57.1        # pinned by the assignment for the Qwen cache-editing experiments
+huggingface_hub==0.36.2     # pinned by the assignment
+datasets==3.6.0             # course data script requires datasets>=3,<5
+peft==0.17.1                # LoRA (compatible with transformers 4.57.1)
+accelerate>=0.34,<2
+safetensors>=0.4
+scipy>=1.11
+numpy>=1.26
+matplotlib>=3.8

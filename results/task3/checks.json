@@ -1,0 +1,51 @@
+{
+  "tokenizer_agreement": [
+    {
+      "prompt": "What is 17 * 23?",
+      "chat_ids_equal": true,
+      "plain_ids_equal": true,
+      "chat_text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is 17 * 23?<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "prompt": "Read this report date: May 25, 2020. Return only the month.",
+      "chat_ids_equal": true,
+      "plain_ids_equal": true,
+      "chat_text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nRead this report date: May 25, 2020. Return only the month.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "prompt": "Unicode: \u03c0 \u2248 3.14159 \u2014 ok?",
+      "chat_ids_equal": true,
+      "plain_ids_equal": true,
+      "chat_text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nUnicode: \u03c0 \u2248 3.14159 \u2014 ok?<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "prompt": "Hello there",
+      "chat_ids_equal": true,
+      "plain_ids_equal": true,
+      "chat_text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nHello there<|im_end|>\n<|im_start|>assistant\n"
+    }
+  ],
+  "eos_ids": [
+    151643,
+    151645
+  ],
+  "format": "Qwen2.5 chat template, default system prompt, add_generation_prompt=True (non-thinking)",
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "split_prefill_max_abs_prob_diff": 0.004630923271179199,
+    "crop_reextend_max_abs_prob_diff": 0.004750967025756836,
+    "argmax_agreement": 1.0,
+    "batched_left_padding_greedy_equal": [
+      true,
+      true
+    ]
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "split_prefill_max_abs_prob_diff": 0.05752450227737427,
+    "crop_reextend_max_abs_prob_diff": 0.006381213665008545,
+    "argmax_agreement": 0.9838709235191345,
+    "batched_left_padding_greedy_equal": [
+      true,
+      true
+    ]
+  }
+}

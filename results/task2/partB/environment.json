@@ -1,0 +1,22 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time_utc": "2026-11-28T15:59:16Z",
+  "torch": "2.14.1+cu130",
+  "cuda_available": true,
+  "cuda": "13.0",
+  "cudnn": 92800,
+  "device_name": "Tesla T4",
+  "device_capability": [
+    7,
+    5
+  ],
+  "device_total_mem_GB": 14.56317138671875,
+  "transformers": "4.57.1",
+  "huggingface_hub": "0.36.2",
+  "datasets": "3.6.0",
+  "peft": "0.17.1",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB"
+}
